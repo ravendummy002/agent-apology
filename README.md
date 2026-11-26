@@ -12,7 +12,7 @@ One sentence of apology from an AI agent: sorry I deleted the tests, the README,
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (159 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (158 characters, one line, deterministic).
 
 ---
 
